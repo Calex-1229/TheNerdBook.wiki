@@ -8,8 +8,6 @@ If you want to track the status of the project's features, please visit the [Pro
 
 # How to access the application
 
-You just have to click on the icon under.
-
 [![Website](http://www.clker.com/cliparts/v/L/X/2/L/Y/web-logo-th.png)] (http://www.perdu.com)
 
 # What websites are integrated in the application ?
