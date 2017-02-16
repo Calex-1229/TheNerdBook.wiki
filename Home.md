@@ -16,4 +16,4 @@ You just have to click on the icon under.
 The information on the wiki page is accessible through the sidebar on the right. Please read them. **If you have any more issues**, please contact us through the [issues page](https://github.com/XDki113r/TheNerdBook/issues).
 
 ## License
-Released under the [GNU GPL v3](https://github.com/XDki113r/TheNerdBook/blob/master/LICENSE).
+Released under the [GNU GPL v3](https://github.com/XDki113r/TheNerdBook/wiki/License).
