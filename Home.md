@@ -12,6 +12,10 @@ You just have to click on the icon under.
 
 [![Website](http://www.clker.com/cliparts/v/L/X/2/L/Y/web-logo-th.png)] (http://www.perdu.com)
 
+# What websites are integrated in the application ?
+
+[![Twitch](http://www.windowscentral.com/sites/wpcentral.com/files/styles/thumbnail/public/topic_images/2016/twitch-logo-topic.png)] (https://www.twitch.tv)
+[![Youtube](http://www.hdicon.com/wp-content/uploads/2012/01/YouTube_2011-100x100.png)](https://www.youtube.com)
 ### Need help?
 The information on the wiki page is accessible through the sidebar on the right. Please read them. **If you have any more issues**, please contact us through the [issues page](https://github.com/XDki113r/TheNerdBook/issues).
 
